@@ -1,0 +1,16 @@
+groq
+langchain-groq
+langchain-community
+tiktoken
+streamlit
+fastapi
+uvicorn
+python-dotenv
+chromadb
+sentence_transformers
+llama-index
+torch
+llama-index-embeddings-huggingface
+llama-index-vector-stores-chroma
+llama-index.core
+llama_cloud
